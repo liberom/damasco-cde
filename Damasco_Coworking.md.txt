@@ -1,0 +1,191 @@
+# Damasco Coworking
+
+## Location and Contact
+
+- WhatsApp: https://wa.me/+595994270316
+- Google Maps embed: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.7314619044814!2d-54.610192899999994!3d-25.514001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f68fd4c48965f3%3A0xb213603fa2e7f457!2sDamasco%20Coworking!5e0!3m2!1sen!2spy!4v1775783743976!5m2!1sen!2spy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+## Identidade Visual
+
+Based on the images provided, Damasco Coworking has a modern, industrial-chic aesthetic that balances warmth with professional clean lines. Here is a breakdown of the visual identity elements you can use to build a consistent and professional landing page.
+
+🎨 Color Palette
+The brand relies on a "Natural Professional" scheme. It uses high-contrast neutrals with warm wood accents.
+
+Primary (Text & Contrast): #1A1A1A (Matte Black / Charcoal). Used for bold typography and structural elements.
+
+Secondary (Action/Accent): #C88D66 (Terracotta / Muted Copper). This is the "Damasco" brand color seen in the logo and iconography.
+
+Backgrounds: #F4F4F4 (Light Gray / Off-White) and #FFFFFF (Pure White) for a clean, spacious feel.
+
+Texture/Natural Tone: #B08D57 (Warm Oak/Wood). Use this for section dividers or card backgrounds to mimic the office furniture.
+
+🔡 Typography
+The brand uses a clean, sans-serif family that feels approachable yet corporate.
+
+Headlines: Bold, uppercase Sans-Serif (e.g., Montserrat, Inter, or Poppins).
+
+Usage: "CREA. GRABA. COMPARTE."
+
+Body Text: Regular weight, high-readability Sans-Serif (e.g., Open Sans or Roboto).
+
+Letter Spacing: Headlines often use slightly increased tracking (letter-spacing) to feel more premium.
+
+📐 Layout & UI Elements
+Geometric Shapes: Incorporate the "V" or "X" pattern seen in the wooden room dividers as background overlays or section transitions.
+
+Transparency: Use semi-transparent dark overlays (black at 60-80% opacity) for text boxes that sit on top of photography, just like the social media posts.
+
+Buttons: Rectangular with sharp corners or a very small border-radius (4px). Use the Terracotta color for "Contact Us" or "Book a Tour" buttons.
+
+Icons: Simple, "thin-line" icons (as seen in the "+" symbols for the features list).
+
+📸 Photography Style
+To match the landing page to the space, your imagery should focus on:
+
+Depth of Field: Shots that show the foreground (desks) with the blurred office background.
+
+Lighting: Warm, interior lighting mixed with bright white ceiling panels.
+
+Content Creation Focus: Show tech gear (tablets, monitors, ring lights) to emphasize their "Content Creation Set" selling point.
+
+✍️ Content Keywords (Copywriting)
+Based on the text in the images, your landing page should highlight:
+
+Professionalism: "Seriedad y presencia."
+
+Creation: "Set de creación de contenidos."
+
+Location: "Microcentro de Ciudad del Este - Edificio Damasco."
+
+Services: Fiscal Address (Dirección Fiscal), Photography Sessions, and Coworking.
+
+Suggested Landing Page Hero Section Structure:
+Headline: Convierte nuestro espacio en tu set de creación.
+
+Subheadline: Ofrecemos el escenario perfecto para capturar tus mejores momentos con estilo y profesionalismo en el corazón de Ciudad del Este.
+
+CTA Button: [Agendar Espacio] (Color: Terracotta)
+
+
+## Content Suggestions
+
+### From images
+
+Image 1: Content Creation Focus
+Main Title: DAMASCOCOWORKING
+
+Headline: CONVIERTE NUESTRO ESPACIO EN TU SET DE CREACIÓN DE CONTENIDOS
+
+List:
+
++ CREA
+
++ GRABA
+
++ COMPARTE
+
+Footer: PARA MÁS INFORMACIÓN, CONTÁCTANOS
+
+Location: MICROCENTRO DE CIUDAD DEL ESTE | EDIFICIO DAMASCO
+
+Social Handle: @COWORKINGDAMASCO
+
+Image 2: Interior/Logo Close-up
+Signage: DAMASCO COWORKING
+
+Background Wall: TEAMWORK MAKES THE DREAMWORK
+
+Image 3: Operating Hours
+Title: HORARIO DE ATENCIÓN
+
+Schedule:
+
+LUNES A VIERNES: 8:00 A 17:00 HS
+
+SÁBADOS: 8:00 A 13:00 HS
+
+Social Handle: @coworkingdamasco
+
+Image 4: Fiscal Address Services
+Main Title: DAMASCOCOWORKING
+
+Headline: USA NUESTRO ESPACIO COMO TU DIRECCIÓN FISCAL
+
+Body Text: Ofrecemos un servicio de dirección fiscal diseñado para darle a tu empresa la seriedad y la presencia que necesita.
+
+Footer: PARA MÁS INFORMACIÓN, CONTÁCTANOS
+
+Location: MICROCENTRO DE CIUDAD DEL ESTE | EDIFICIO DAMASCO
+
+Social Handle: @COWORKINGDAMASCO
+
+Image 5: Photography Sessions
+Main Title: DAMASCOCOWORKING
+
+Headline: HAZ DE TU SESIÓN DE FOTOS UNA EXPERIENCIA ÚNICA
+
+Body Text: nuestro espacio es el escenario perfecto para capturar tus mejores momentos con estilo y profesionalismo
+
+Footer: PARA MÁS INFORMACIÓN, CONTÁCTANOS
+
+Location: MICROCENTRO DE CIUDAD DEL ESTE | EDIFICIO DAMASCO
+
+Social Handle: @COWORKINGDAMASCO
+
+### From Instagram Descriptions
+
+¿Cansado de trabajar con distracciones o tener reuniones en cafeterías ruidosas? 📉 Eleva tu productividad al siguiente nivel en Damasco Coworking.
+
+Un espacio diseñado para emprendedores, nómadas digitales y equipos que buscan verdaderos resultados.
+
+✅ Estaciones de trabajo modernas y ergonómicas.
+✅ Salas de reuniones privadas para cerrar tus mejores tratos.
+✅ Internet de alta velocidad garantizado.
+✅ Ambiente climatizado y zona de café para recargar energías.
+
+Como decimos aquí: Teamwork makes the dream work. 🤝
+
+📍 Ven a conocer tu nueva oficina en Ciudad del Este.
+📲 Haz clic en el enlace de nuestra bio o envíanos un DM para agendar tu visita hoy mismo.
+
+
+---
+
+¡Encontrá un lugar Perfecto para trabajar!
+Damasco Coworking te ofrece diversos espacios, cómodos, para que puedas trabajar o estudiar.
+Alquileres por hora, día o mes.
+Entrá en contacto con nosotros para más informaciónes.
+📲 +595 994270316
+📍Ubicado sobre la Avenida Carlos Antonio López, en el Edificio Damasco
+
+---
+
+📍 No coração de Ciudad del Este nasce um novo espaço para trabalhar com conforto, foco e estilo.
+
+Conheça o Damasco Coworking, um ambiente pensado para estudantes, freelancers, empreendedores e empresas que valorizam estrutura, privacidade e produtividade.
+
+🔹 Mesas compartilhadas e dedicadas
+🔹 Sala de reunião equipada
+🔹 Cabines privativas
+🔹 Auditório para eventos
+🔹 Cozinha, lounge e muito mais
+
+✨ Tudo em um só lugar, com ambiente moderno e profissional.
+📍 Estamos na Av. Carlos Antonio López, Edifício Damasco.
+
+📲 Fale com a gente pelo WhatsApp ou Instagram e agende sua visita!
+
+---
+
+📍No centro de Ciudad del Este, existe um espaço onde seu trabalho rende mais.
+Apresentamos o Damasco Coworking, um ambiente completo e moderno para quem estuda, trabalha em home office, empreende ou realiza reuniões e eventos.
+
+🔹 Mesas compartilhadas e dedicadas
+🔹 Sala de reunião equipada
+🔹 Cabines privativas com acesso 24h
+🔹 Auditório para até 30 pessoas
+🔹 Cozinha, lounge e networking de verdade
+
+⚡️Estrutura profissional, vibe inspiradora e localização estratégica.
+📲 Siga nosso perfil e venha conhecer tudo de perto!
